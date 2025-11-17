@@ -4,6 +4,7 @@ const email = document.getElementById('email');
 const password = document.getElementById('password');
 const errorMsg = document.getElementById('errorMsg');
 const adminPage = document.getElementById('adminPage');
+const VisitWebiste = document.getElementById('VisitWebsite');
 
 debugger
 const correctUsername = "makecodelit@gmail.com";
@@ -32,7 +33,7 @@ const mainContent = document.getElementById('mainContent');
 const loginBtn = document.getElementById('loginBtn');
 const dashboard = document.getElementById('dashboard');
 
-loginBtn.addEventListener('click', (e) => {
+VisitWebiste.addEventListener('click', (e) => {
     e.preventDefault();
       adminPage.style.display = 'none';
       dashboard.style.setProperty('display', 'block', 'important');
